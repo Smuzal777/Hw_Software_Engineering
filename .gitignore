@@ -1,0 +1,100 @@
+# Файлы сборки и исполняемые файлы
+*.exe
+*.dll
+*.bin
+*.lib
+*.a
+*.so
+*.dylib
+*.obj
+*.o
+*.ko
+*.pdb
+*.ipdb
+*.iobj
+*.ilk
+*.exp
+
+# Файлы Visual Studio
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.db
+*.tlog
+*.log
+*.idb
+*.aps
+*.ncb
+*.opt
+*.plg
+
+# Папки сборки
+[Bb]uild/
+[Bb]uild64/
+[Bb]uild32/
+[Dd]ebug/
+[Rr]elease/
+[Rr]eleases/
+[Xx]64/
+[Xx]86/
+[Ww]in32/
+[Oo]bj/
+[Oo]ut/
+[Bb]in/
+
+# Папки VS
+.vs/
+*.VC.db
+*.VC.VC.opendb
+
+# Файлы кэша Intellisense
+*.ipch/
+*.sdf
+
+# Файлы предкомпилированных заголовков
+*.pch
+
+# Резервные копии и временные файлы
+*~
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Документация
+*.pdf
+*.chm
+
+# Архивы
+*.zip
+*.rar
+*.7z
+
+# Логи
+*.log
+*.dmp
+
+# Файлы специфичные для Windows
+Thumbs.db
+Desktop.ini
+
+# Файлы установки
+*.msi
+*.cab
+
+# Файлы анализа кода
+*.codeanalysis
+*.lastbuildstate
+
+# Файлы покрытия кода
+*.coverage
+*.coveragexml
+
+# Файлы тестирования
+*.trx
+*.testresult
